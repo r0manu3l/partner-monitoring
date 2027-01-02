@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "moviired",
     "status": "down",
-    "uptime": "97.19%",
+    "uptime": "97.14%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
-    "uptimeYear": "88.79%",
+    "uptimeYear": "88.57%",
     "time": 201,
     "timeDay": 0,
     "timeWeek": 0,
@@ -18,7 +18,8 @@
     "dailyMinutesDown": {
       "2026-02-26": 63,
       "2026-05-15": 143,
-      "2027-01-01": 375,
+      "2027-01-02": 110,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -67,17 +68,17 @@
     "url": "$SISTARBANC_URL",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "sistarbanc",
-    "status": "up",
+    "status": "down",
     "uptime": "99.00%",
-    "uptimeDay": "49.11%",
-    "uptimeWeek": "88.43%",
+    "uptimeDay": "99.99%",
+    "uptimeWeek": "92.73%",
     "uptimeMonth": "56.26%",
     "uptimeYear": "96.27%",
     "time": 1712,
-    "timeDay": 1629,
-    "timeWeek": 1621,
-    "timeMonth": 2423,
-    "timeYear": 1716,
+    "timeDay": 1210,
+    "timeWeek": 1650,
+    "timeMonth": 2481,
+    "timeYear": 1717,
     "dailyMinutesDown": {
       "2026-02-17": 106,
       "2026-04-29": 90,
@@ -97,7 +98,8 @@
       "2026-12-10": 1440,
       "2026-12-09": 989,
       "2026-12-25": 433,
-      "2026-12-31": 733
+      "2026-12-31": 733,
+      "2027-01-02": 0
     }
   }
 ]
